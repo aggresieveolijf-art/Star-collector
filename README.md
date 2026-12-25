@@ -17,7 +17,8 @@ In the black window that opens, type this and press Enter:
 
 pip install PyQt6
 
-After that, enter this to play the game.
+After that, enter this to play the game:
+
 python main.py
 
 ![Star Collector Gameplay](Schermafbeelding124558.png.png)
