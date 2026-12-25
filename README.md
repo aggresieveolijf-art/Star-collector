@@ -9,5 +9,4 @@ A two-level arcade game built with Python and PyQt6. Use the Left and Right arro
 2. Run the game:
    `python main.py`
 
-![Star Collector Gameplay](Schermafbeelding124558.png)
 ![Star Collector Gameplay](Schermafbeelding125308.png)
